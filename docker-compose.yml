@@ -1,0 +1,14 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: hotel-booking-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: hotel_booking
+    ports:
+      - "3306:3306"
+    volumes:
+      - hotel-booking-data:/var/lib/mysql
+
+volumes:
+  hotel-booking-data:
